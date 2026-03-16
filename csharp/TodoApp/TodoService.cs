@@ -21,6 +21,7 @@ public class TodoService
             CreatedAt = DateTime.Now
         };
         _items.Add(item);
+        ItemAdded?.Invoke(this, EventArgs.Empty);
     }
 
     // When soft is true, should mark as deleted instead of removing
